@@ -1,0 +1,12 @@
+{
+  "benchmark": "ReconAI controlled synthetic evaluation benchmark",
+  "total_scenarios": 10000,
+  "correct": 10000,
+  "failed": 0,
+  "overall_accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "failure_count": 0,
+  "note": "Precision/recall/F1 measure exact expected response status and classification. They are not model confidence scores."
+}

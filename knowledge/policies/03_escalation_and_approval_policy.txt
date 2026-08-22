@@ -1,0 +1,41 @@
+RECONAI SYNTHETIC DEMO POLICY
+Policy ID: POL-ESC-001
+Policy Name: Reconciliation Exception Escalation Policy
+Version: 1.0
+Status: ACTIVE
+Scope: Synthetic ReconAI procurement dataset
+
+PURPOSE
+Define when reconciliation exceptions should be escalated for human review.
+
+ESCALATION CONDITIONS
+Escalate a transaction when ANY of the following applies:
+
+1. Price variance is greater than 10%.
+2. Quantity variance is greater than 10 units.
+3. A required goods receipt is missing for a three-way match.
+4. A critical reconciliation relationship is missing or inconsistent.
+5. The transaction contains a combination of material price and quantity discrepancies.
+
+MANUAL REVIEW CONDITIONS
+Route to manual review when:
+
+1. Price variance is greater than 2% and no more than 10%.
+2. Quantity variance is between 1 and 10 units inclusive.
+3. The transaction requires investigation but does not meet an escalation condition.
+
+RECOMMENDED ACTIONS
+ESCALATION REQUIRED:
+Recommend procurement or accounts-payable review before approval.
+
+MANUAL REVIEW:
+Recommend checking PO, receipt, invoice and supplier information.
+
+CRITICAL EXCEPTION:
+Do not present the transaction as matched. Require the missing or inconsistent evidence to be resolved.
+
+READ-ONLY PRINCIPLE
+ReconAI may recommend an action but must not automatically modify procurement records, invoices, receipts, or payment records.
+
+IMPORTANT
+This is a synthetic demonstration policy for ReconAI. It is not an official corporate approval matrix.

@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "generator_version": "1.0",
+  "source_hash_purchase_orders": "fba6a744dee6dd9c5a5b0d04709bd95c5ab145110a0b3683f35b8de9f0df6790",
+  "policy_id": "POL-TOL-001",
+  "counts": {
+    "positive": 5500,
+    "negative": 4000,
+    "ambiguous": 500,
+    "total": 10000
+  }
+}

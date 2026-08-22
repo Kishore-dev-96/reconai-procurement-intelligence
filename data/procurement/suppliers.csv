@@ -1,0 +1,9 @@
+id,company_id,name,abn,category,payment_terms_days,lead_time_days,status,created_date,contact_name,contact_email,contact_phone
+26a2ea43-61c1-4065-bd23-9696db35ea27,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,Anderson and Sons,55826201224,stock,30,20,active,2024-04-06,Sharon Thompson-Smith,georgiabrooks@example.net,0131 4960121
+5bcedb53-ea12-4e96-adab-ccbf68776761,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,"Shaw, Burke and Bull",18505708177,utilities,7,20,active,2024-04-06,Douglas Jones,warneralexandra@example.net,(0151) 496 0910
+4a7e5f57-1dbc-48fe-8972-c31d08cff97c,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,Rowley and Sons,28760998959,stock,30,7,active,2024-04-06,Maurice Reid,emily66@example.com,(0151)4960542
+aee1fa72-91ca-4261-86f5-0c6d57b11555,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,"Chambers, Taylor and Anderson",36456810429,utilities,30,4,active,2024-04-06,Josh Whitehead-James,stephenssara@example.com,(0113) 496 0828
+53e2dab0-539c-4ac5-a8bd-02896c4cafd6,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,"Young, Newton and Reynolds",37021113388,stock,30,7,active,2024-04-06,Barry Gordon,chloe29@example.com,+4428 9018054
+a868849d-dc2a-46c8-9057-963a3c7e6489,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,Douglas-Pearson,85536482194,stock,30,2,active,2024-04-06,Ms Sophie Swift,holdengraham@example.com,+44(0)28 9018 0819
+de807520-768c-4509-a224-b38dcd472d60,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,Lyons-Jones,47928709130,utilities,30,17,active,2024-04-06,Owen Warner,newtonkerry@example.com,01144960264
+2ae5c8cd-b7cc-4799-9389-435885c26367,dd6f7306-36ed-4c9f-9996-6c5ab35d6628,Murphy-Ali,6072798396,stock,30,10,active,2024-04-06,Elaine Donnelly,gavin93@example.com,+44(0)1514960556

@@ -1,0 +1,2 @@
+# Delivery Policy
+Receipts more than 30 days after the order date should be classified as delivery risk. Quantity overages and shortages must be reviewed against the PO.

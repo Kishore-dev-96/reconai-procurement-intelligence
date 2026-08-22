@@ -1,0 +1,54 @@
+RECONAI SYNTHETIC DEMO POLICY
+Policy ID: POL-DEF-001
+Policy Name: Reconciliation Definitions and Evidence Rules
+Version: 1.0
+Status: ACTIVE
+Scope: Synthetic ReconAI procurement dataset
+
+PURPOSE
+Provide consistent definitions so ReconAI does not use ambiguous business terminology.
+
+PURCHASE ORDER
+A procurement record describing what the organization ordered from a supplier.
+
+GOODS RECEIPT
+A record indicating goods received against a purchase order.
+
+SUPPLIER INVOICE
+A supplier billing record associated with a purchase order.
+
+TWO-WAY MATCH
+Comparison between purchase order and invoice information.
+
+THREE-WAY MATCH
+Comparison between purchase order, goods receipt, and invoice information.
+
+MATCHED
+All required comparisons pass the configured tolerance rules and the required evidence exists.
+
+UNMATCHED
+At least one required comparison fails or a required relationship/evidence is missing.
+
+PENDING
+The transaction cannot yet be treated as fully reconciled because required processing or evidence is incomplete.
+
+PRICE VARIANCE
+The difference between the relevant PO amount and invoice amount expressed as an amount and percentage.
+
+QUANTITY VARIANCE
+The difference between the relevant invoiced quantity and received quantity.
+
+EVIDENCE
+Actual records returned from ReconAI's structured database or an explicitly retrieved policy document.
+
+GROUNDING RULE
+Transactional facts such as PO identifiers, supplier names, quantities, dates and amounts must come from structured database results.
+
+POLICY RULE
+Business interpretation such as tolerance or escalation thresholds must come from the policy knowledge base.
+
+HALLUCINATION PREVENTION
+If a fact is not present in the structured data or applicable policy context, ReconAI must say that the information is unavailable rather than inventing it.
+
+IMPORTANT
+These definitions are synthetic ReconAI demonstration terminology.

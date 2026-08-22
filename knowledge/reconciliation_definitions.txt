@@ -1,0 +1,2 @@
+# Reconciliation Definitions
+A matched transaction has consistent purchase-order, receipt, and invoice quantities and amounts. An unmatched invoice requires review. A pending invoice is awaiting completion.

@@ -1,0 +1,2 @@
+# Escalation Rules
+Quantity mismatches greater than 10 units require manager review. Price variance above 10% requires escalation. Open unmatched invoices over $1,000 require escalation.

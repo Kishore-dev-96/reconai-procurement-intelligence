@@ -1,0 +1,58 @@
+RECONAI SYNTHETIC DEMO POLICY
+Policy ID: POL-TOL-001
+Policy Name: Price and Quantity Tolerance Policy
+Version: 1.0
+Status: ACTIVE
+Scope: Synthetic ReconAI procurement dataset
+
+PURPOSE
+Small operational differences should not automatically become high-priority exceptions. ReconAI therefore evaluates defined tolerance bands.
+
+PRICE VARIANCE
+Calculate:
+
+price_variance_percent =
+ABS(invoice_amount - po_amount) / ABS(po_amount) * 100
+
+Rules:
+0% to 2% inclusive:
+ACCEPTABLE
+
+Greater than 2% and up to 10%:
+MANUAL REVIEW
+
+Greater than 10%:
+ESCALATION REQUIRED
+
+QUANTITY VARIANCE
+Calculate:
+
+quantity_variance =
+invoice_quantity - received_quantity
+
+Rules:
+0 units:
+MATCHED
+
+Absolute quantity variance from 1 through 10 units:
+MANUAL REVIEW
+
+Absolute quantity variance greater than 10 units:
+ESCALATION REQUIRED
+
+MISSING RECEIPT
+If a three-way match is required and an invoice has no corresponding goods receipt:
+CRITICAL EXCEPTION
+
+BOUNDARY RULES
+Exactly 2% price variance is acceptable.
+A price variance above 2% enters manual review.
+
+Exactly 10% price variance remains in manual review.
+A price variance above 10% requires escalation.
+
+Exactly 10 units of quantity variance remains in manual review.
+More than 10 units requires escalation.
+
+IMPORTANT
+These thresholds are synthetic ReconAI demo values chosen to make the demonstration deterministic and testable. They are not universal accounting rules and are not presented as official SAP policy.

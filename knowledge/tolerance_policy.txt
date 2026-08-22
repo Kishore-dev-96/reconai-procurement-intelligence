@@ -1,0 +1,2 @@
+# Tolerance Policy
+Price variances below 2% are within acceptable tolerance. Price variances between 2% and 10% require manual review. Price variances above 10% require escalation.

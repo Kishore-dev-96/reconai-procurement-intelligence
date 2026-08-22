@@ -1,0 +1,45 @@
+RECONAI SYNTHETIC DEMO POLICY
+Policy ID: POL-GR-001
+Policy Name: Goods Receipt and Delivery Exception Policy
+Version: 1.0
+Status: ACTIVE
+Scope: Synthetic ReconAI procurement dataset
+
+PURPOSE
+Define how ReconAI treats receipt availability and delivery timing during reconciliation.
+
+RECEIPT REQUIRED
+For a three-way match, an invoice should have corresponding goods-receipt evidence.
+
+NO RECEIPT
+If an invoice exists but the required goods receipt is missing:
+Classification: MISSING_RECEIPT
+Severity: CRITICAL
+Recommended action: Hold for human review.
+
+QUANTITY SHORTAGE
+If received quantity is lower than invoiced quantity:
+Classification: QUANTITY_VARIANCE
+
+If the absolute difference is 1-10 units:
+Manual review.
+
+If the absolute difference is greater than 10 units:
+Escalation required.
+
+OVER-RECEIPT
+If received quantity is greater than the relevant ordered quantity:
+Classification: OVER_RECEIPT
+Recommended action: Review whether the additional quantity was authorized.
+
+LATE RECEIPT
+For the synthetic demonstration:
+If a receipt is more than 30 calendar days after the relevant PO order date:
+Classification: DELIVERY_RISK
+Recommended action: Review supplier delivery performance.
+
+DATE INTERPRETATION
+ReconAI must use actual dates from the database. It must never invent a delivery date.
+
+IMPORTANT
+The 30-day threshold is a synthetic ReconAI demonstration rule and is not an official SAP or supplier contract requirement.

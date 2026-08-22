@@ -1,0 +1,53 @@
+# ─── Secrets & credentials ──────────────────────────────────────────────────
+.env
+*.pem
+*.key
+secrets/
+
+# ─── Python artefacts ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Virtual environments ────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env/
+
+# ─── ReconAI runtime & generated ─────────────────────────────────────────────
+data/reconai.duckdb
+data/reconai.duckdb.wal
+data/external_sources/
+runtime/
+.runtime_clean/
+.deps/
+.server_runtime*/
+work/live_runtime/
+work/data_sessions/
+work/policy_preview/
+outputs/
+
+# ─── Logs & temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Node (if any frontend tooling is added later) ───────────────────────────
+node_modules/
+
+# ─── IDE / editor ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.code-workspace

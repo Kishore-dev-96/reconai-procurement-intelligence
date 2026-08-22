@@ -1,0 +1,46 @@
+RECONAI SYNTHETIC DEMO POLICY
+Policy ID: POL-MATCH-001
+Policy Name: Purchase Order Three-Way Matching
+Version: 1.0
+Status: ACTIVE
+Scope: Synthetic ReconAI procurement dataset
+
+PURPOSE
+This policy defines how ReconAI evaluates purchase orders, goods receipts, and supplier invoices for reconciliation.
+
+CORE RULE
+For transactions configured for three-way matching, ReconAI compares:
+1. Purchase Order (PO)
+2. Goods Receipt (GR)
+3. Supplier Invoice
+
+A transaction is considered MATCHED only when the required quantity and monetary comparisons are within the applicable tolerance rules and the required receipt relationship exists.
+
+MATCHING LOGIC
+A. PO-to-Invoice price comparison:
+   Compare the applicable PO price/amount with the invoice price/amount.
+
+B. GR-to-Invoice quantity comparison:
+   Compare the invoiced quantity with the quantity actually received.
+
+C. Receipt existence:
+   If an invoice requires three-way matching and no corresponding goods receipt exists, the transaction is an exception.
+
+D. PO reference:
+   The PO identifier must link the invoice and goods receipt to the same purchase order.
+
+OUTCOMES
+MATCHED:
+All required comparisons pass and required receipt evidence exists.
+
+REVIEW:
+A variance exists but remains within the review range defined by the tolerance policy.
+
+ESCALATE:
+A variance exceeds an escalation threshold or a critical reconciliation condition exists.
+
+BLOCKED:
+A required record is missing or a critical mismatch prevents safe approval.
+
+IMPORTANT
+This is a synthetic demonstration policy created for ReconAI. It is not an official SAP, Microsoft, Oracle, or customer policy.
