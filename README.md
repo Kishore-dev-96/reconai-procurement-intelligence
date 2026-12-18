@@ -1,7 +1,7 @@
 # ReconAI — Procurement Intelligence Platform
 
 ReconAI is a FastAPI + DuckDB application that brings SAP-style **three-way matching** and procurement reconciliation into a clean, chat-driven interface. Ask plain-English questions about purchase orders, goods receipts, supplier invoices, and payments — ReconAI queries its analytical database, applies configurable policy rules, and returns grounded, evidence-backed answers with a full SQL audit trace.
-
+Live Link -- https://reconai-1qw3.onrender.com/
 > **No LLM hallucination for transactional data.** Gemini classifies the question intent. DuckDB answers it. Policy documents are retrieved separately and never used to invent transactional facts.
 
 ---
